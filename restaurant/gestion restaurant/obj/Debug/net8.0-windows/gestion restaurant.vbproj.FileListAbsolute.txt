@@ -1,0 +1,16 @@
+C:\Users\GIS\Desktop\programation even\restaurant\gestion restaurant\bin\Debug\net8.0-windows\gestion restaurant.exe
+C:\Users\GIS\Desktop\programation even\restaurant\gestion restaurant\bin\Debug\net8.0-windows\gestion restaurant.deps.json
+C:\Users\GIS\Desktop\programation even\restaurant\gestion restaurant\bin\Debug\net8.0-windows\gestion restaurant.runtimeconfig.json
+C:\Users\GIS\Desktop\programation even\restaurant\gestion restaurant\bin\Debug\net8.0-windows\gestion restaurant.dll
+C:\Users\GIS\Desktop\programation even\restaurant\gestion restaurant\bin\Debug\net8.0-windows\gestion restaurant.pdb
+C:\Users\GIS\Desktop\programation even\restaurant\gestion restaurant\obj\Debug\net8.0-windows\gestion_restaurant.Form1.resources
+C:\Users\GIS\Desktop\programation even\restaurant\gestion restaurant\obj\Debug\net8.0-windows\gestion restaurant.vbproj.GenerateResource.cache
+C:\Users\GIS\Desktop\programation even\restaurant\gestion restaurant\obj\Debug\net8.0-windows\gestion restaurant.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GIS\Desktop\programation even\restaurant\gestion restaurant\obj\Debug\net8.0-windows\gestion restaurant.AssemblyInfoInputs.cache
+C:\Users\GIS\Desktop\programation even\restaurant\gestion restaurant\obj\Debug\net8.0-windows\gestion restaurant.AssemblyInfo.vb
+C:\Users\GIS\Desktop\programation even\restaurant\gestion restaurant\obj\Debug\net8.0-windows\gestion restaurant.vbproj.CoreCompileInputs.cache
+C:\Users\GIS\Desktop\programation even\restaurant\gestion restaurant\obj\Debug\net8.0-windows\gestion restaurant.dll
+C:\Users\GIS\Desktop\programation even\restaurant\gestion restaurant\obj\Debug\net8.0-windows\refint\gestion restaurant.dll
+C:\Users\GIS\Desktop\programation even\restaurant\gestion restaurant\obj\Debug\net8.0-windows\gestion restaurant.pdb
+C:\Users\GIS\Desktop\programation even\restaurant\gestion restaurant\obj\Debug\net8.0-windows\gestion restaurant.genruntimeconfig.cache
+C:\Users\GIS\Desktop\programation even\restaurant\gestion restaurant\obj\Debug\net8.0-windows\ref\gestion restaurant.dll
